@@ -1,0 +1,9 @@
+build:       # This job runs in the build stage, which runs first.
+  image: texlive/texlive
+  script:
+    - pdflatex -halt-on-error -file-line-error -jobname=c++bicocca2026 tex/main.tex
+    - pdflatex -halt-on-error -file-line-error -jobname=c++bicocca2026 tex/main.tex
+
+  artifacts:
+    paths:
+      - "tex/c++bicocca2026.pdf"
