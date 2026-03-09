@@ -8,7 +8,7 @@
 
 This guide documents the steps to install, on _macOS-based_ laptops and
 desktops, all the software needed to attend the hands-on session of this
-**Advanced C++ ** course.
+**Advanced C++** course.
 
 ## Xcode Command Line Tools
 
