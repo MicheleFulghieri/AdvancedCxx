@@ -8,6 +8,7 @@ TRANS = "\PassOptionsToClass{trans}{beamer}\input{main}"
 pf2024.pdf: $(TEXFILES)
 	rm -f contents.tex
 	echo '\input{memory_management.tex}' >> contents.tex
+	echo '\input{polymorphism.tex}' >> contents.tex
 	$(LATEX) -jobname=c++bicocca2026 main
 	$(LATEX) -jobname=c++bicocca2026 main
 	rm contents.tex
