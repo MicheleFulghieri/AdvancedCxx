@@ -1378,8 +1378,8 @@ class UniquePtr \{
 \begin{frame}{Move semantics}
 
   \begin{itemize}
-  \item It allows to properly \textit{move} (i.e. pass) the responsibility of a
-    resource from one managing object to another
+  \item It allows to properly \textit{move} (i.e. transfer) the responsibility
+    of a resource from one managing object to another
   \item Mainly driven by optimization considerations but also a solution to
     a proper management of resources
   \item Introduced in the language by \Cpp{}11, thanks to a new type of reference,
@@ -1902,8 +1902,8 @@ q = std::move(p);\end{codeblock}
     \item i.e. \textbf{the class invariant is preserved}
     \item not always easy, especially for the move constructor
     \end{itemize}
-  \item<4-> Move operations should be declared \code{noexcept}, which means
-    ``this function/operation doesn't fail'' (more or less)
+  \item<4-> Move operations should be declared \code{noexcept}, which
+    approximately means ``this function/operation doesn't fail''
   \item<5-> The automatically generated operations may not be correct
   \item<5-> The move operations can be explicitly provided or suppressed
   \end{itemize}
